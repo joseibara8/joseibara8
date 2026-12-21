@@ -25,4 +25,4 @@ Construyo paginas backend y frontend
 
 ---
 
-## ![GitHub Stats Card](https://ghstats.dev/api/card?username=joseibara8&theme=gruvbox&border_radius=22)
+##[![GitHubCard](https://githubcard.com/joseibara8.svg)](https://githubcard.com/joseibara8/card?utm_source=github&utm_medium=readme)
