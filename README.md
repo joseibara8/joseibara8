@@ -24,5 +24,4 @@ Construyo paginas backend y frontend
 | todo list| es un todo list que permite agregar borrar archivar restaurar notas que son editables tambien cuenta con inicio de session y registro en base de datos | Js · html · css · express · node · mysql |
 
 ---
-
 [![joseibara8's GitHubCard](https://githubcard.com/joseibara8.svg?d=uYREQzY4slhj)](https://githubcard.com/joseibara8/card?utm_source=github&utm_medium=readme)
