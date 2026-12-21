@@ -25,4 +25,4 @@ Construyo paginas backend y frontend
 
 ---
 
-##[![GitHubCard](https://githubcard.com/joseibara8.svg)](https://githubcard.com/joseibara8/card?utm_source=github&utm_medium=readme)
+[![joseibara8's GitHubCard](https://githubcard.com/joseibara8.svg?d=uYREQzY4slhj)](https://githubcard.com/joseibara8/card?utm_source=github&utm_medium=readme)
