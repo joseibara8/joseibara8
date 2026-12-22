@@ -24,7 +24,7 @@ Construyo paginas backend y frontend
 |---|---|---|
 | Punto de Venta | Aplicación web para administrar productos, inventario, ventas, ganancias y reportes. Incluye autenticación de usuarios y registro de operaciones. | JavaScript · TypeScript · React · Next.js · PostgreSQL · CSS |
 | Notes App | Aplicación para crear, editar y eliminar notas. Cuenta con registro, inicio de sesión y verificación de usuarios mediante código enviado por correo electrónico. | JavaScript · React · Next.js · PostgreSQL · CSS · Nodemailer |
-| Carrito de Compras | Motor de carrito de compras desarrollado aplicando programación orientada a objetos, encapsulamiento, herencia, abstracción e interfaces. Incluye gestión de productos, stock y estrategias de descuentos. | TypeScript |
+| Carrito de Compras | Motor de carrito de compras desarrollado aplicando programación orientada a objetos, encapsulamiento, herencia, abstracción e interfaces. Incluye gestión de productos, stock y estrategias de descuentos. | TypeScript . vitest |
 | Portafolio Web | Sitio web personal para presentar mis proyectos, tecnologías, información profesional y medios de contacto. Incluye enlaces a GitHub y demos de proyectos, además de descarga de CV. | JavaScript · React · Next.js · CSS |
 
 ---
