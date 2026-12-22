@@ -3,7 +3,6 @@
 
 ### full stack Developer · Mazatlan, MX 🇲🇽
 
-Construyo paginas backend y frontend 
 
 · [LinkedIn](https://www.linkedin.com/in/jose-benjam%C3%ADn-ibarra-sanchez-324687318/) · [Email](alogaruso@gmail.com) 
 
