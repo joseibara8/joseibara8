@@ -27,4 +27,4 @@
 | Portafolio Web | Sitio web personal para presentar mis proyectos, tecnologías, información profesional y medios de contacto. Incluye enlaces a GitHub y demos de proyectos, además de descarga de CV. | JavaScript · React · Next.js · CSS |
 
 ---
-[![joseibara8's GitHubCard](https://githubcard.com/joseibara8.svg?d=uYREQzY4slhj)](https://githubcard.com/joseibara8/card?utm_source=github&utm_medium=readme)
+[![joseibara8's GitHub Stats](https://www.githubstats.tech/api/card?username=joseibara8&theme=tokyo-night-storm&size=small&show_name=1&show_grade=1&show_stars=1&show_commits=1&show_prs=1&show_issues=1&show_contributed=0&show_year=1&show_top_repo=1&show_profile=0&show_top_percent=0&contrib_stars=1)](https://www.githubstats.tech)
