@@ -17,7 +17,6 @@ Construyo paginas backend y frontend
 
 ---
 
-### Projects
 
 ### Projects
 
